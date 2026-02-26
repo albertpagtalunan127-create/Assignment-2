@@ -1,0 +1,5 @@
+101,Albert,BSIT,90
+102,Justin,BSCS,92
+103,Jerald,BSIT,75
+104,Jhon Doe ,BSCS,80
+105,Gio,BSIT,95
